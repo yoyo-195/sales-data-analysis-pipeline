@@ -58,44 +58,6 @@ sales-data-analysis-pipeline/
 
 ![Correlation Matrix](reports/figures/correlation_matrix.png)
 
-## How to Run the Project
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/sales-data-analysis-pipeline.git
-cd sales-data-analysis-pipeline
-```
-
-### 2. Create and activate a virtual environment
-
-```bash
-python -m venv .venv
-```
-
-On Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-On macOS/Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the automated pipeline
-
-```bash
-python src/sales_pipeline.py
-```
 
 The script generates:
 
@@ -125,15 +87,3 @@ The generated Excel workbook includes:
 - Seaborn
 - openpyxl
 - Jupyter Notebook
-
-## Resume Description
-
-**Sales Data Analysis Pipeline — Python, Pandas, Matplotlib, Seaborn, Jupyter, openpyxl**
-
-- Built an end-to-end EDA pipeline on a 5,000-row retail dataset, including null handling, type conversion, deduplication, and feature engineering.
-- Automated Excel report generation using `openpyxl`, replacing a manual reporting workflow with a reproducible single-command pipeline.
-- Produced business-ready visualizations, including bar charts, heatmaps, trend charts, and correlation matrices with stakeholder-focused interpretation.
-
-## Dataset Note
-
-This project uses a synthetic retail sales dataset created for portfolio and learning purposes.
